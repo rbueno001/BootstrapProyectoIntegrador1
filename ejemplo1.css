@@ -1,0 +1,28 @@
+.caja{
+    height: 100px;
+}
+.cajota{
+    height: 400px;
+}
+.blue{
+    background-color: blue;
+    height: 200px;
+}
+.yellow{
+    background-color: yellow;
+}
+.purple{
+    background-color: purple;
+}
+.green{
+    background-color: green;
+}
+.grey{
+    background-color: grey;
+}
+.red{
+    background-color: red;
+}
+.fila-contenedores{
+    height: 400px;
+}
